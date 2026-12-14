@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guilherme de Almeida Cruz | Portfólio de Desenvolvimento Web</title>
+<meta name="description" content="Portfólio de Guilherme de Almeida Cruz, estudante de Análise e Desenvolvimento de Sistemas com foco em desenvolvimento web. Veja formação, habilidades, projetos e contato.">
+<meta name="author" content="Guilherme de Almeida Cruz">
+<meta name="theme-color" content="#0f1626">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Guilherme de Almeida Cruz | Portfólio">
+<meta property="og:description" content="Estudante de ADS com foco em desenvolvimento web. Conheça meus projetos e entre em contato.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E💻%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap">
+<link rel="stylesheet" href="styles.css">
+<script src="script.js" defer></script>
+<script>
+  // Marca que o JS está ativo e aplica o tema salvo antes da página aparecer (evita "piscar")
+  document.documentElement.classList.add('js');
+  try { document.documentElement.dataset.tema = localStorage.getItem('tema') || 'escuro'; } catch (e) {}
+</script>
+</head>
+<body>
+<a class="sr" href="#conteudo">Pular para o conteúdo</a>
+<!-- Ícones reutilizáveis (usados na seção de contato) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-mail" viewBox="0 0 24 24"><path d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/><path d="m22 6-10 7L2 6"/></symbol>
+  <symbol id="i-in" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></symbol>
+  <symbol id="i-gh" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></symbol>
+  <symbol id="i-ig" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></symbol>
+</svg>
+<!-- ===== MENU ===== -->
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="#inicio" aria-label="Ir para o início">&lt;<b>Guilherme</b>/&gt;</a>
+    <nav id="menu" aria-label="Menu principal">
+      <a href="#inicio">Início</a><a href="#sobre">Sobre</a><a href="#formacao">Formação</a><a href="#habilidades">Habilidades</a><a href="#projetos">Projetos</a><a href="#voluntariado">Voluntariado</a><a href="#contato">Contato</a>
+    </nav>
+    <div class="acoes">
+      <button class="ib" id="btn-tema" type="button" aria-label="Ativar tema claro">☀</button>
+      <button class="ib menu-btn" id="btn-menu" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu">☰</button>
+    </div>
+  </div>
+</header>
+<main id="conteudo">
+<!-- ===== 1. INÍCIO ===== -->
+<section id="inicio" class="hero" aria-labelledby="t-hero">
+  <div class="wrap">
+    <div class="foto">
+      <img src="img/fotoGui.png" alt="Foto de Guilherme de Almeida Cruz" width="300" height="300">
+    </div>
+    <div>
+      <h1 id="t-hero">Guilherme de Almeida Cruz</h1>
+      <!-- Texto que é "digitado" pelo JavaScript (frases no final do arquivo script.js) -->
+      <p class="cargo" aria-hidden="true">› <span id="digita">Estudante de ADS · Desenvolvimento Web</span><span class="cursor"></span></p>
+      <p class="lead">Estudante de Análise e Desenvolvimento de Sistemas com foco em desenvolvimento web, em busca do primeiro estágio na área de tecnologia.</p>
+      <div class="botoes">
+        <a class="btn btn-p" href="#projetos">Ver projetos</a>
+        <a class="btn btn-s" href="#contato">Entrar em contato</a>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- ===== 2. SOBRE MIM ===== -->
+<section id="sobre" class="secao" aria-labelledby="t-sobre">
+  <div class="wrap reveal">
+    <h2 id="t-sobre">Sobre mim</h2>
+    <div class="texto">
+      <p>Olá! Sou o Guilherme, tenho 19 anos e estou cursando Análise e Desenvolvimento de Sistemas, com foco em desenvolvimento web.</p>
+      <p>Venho estudando HTML, CSS e JavaScript, além de Git e GitHub, e coloco o que aprendo em prática em projetos acadêmicos e em grupo, como um simulador de sensores de alagamento e um site de barbearia.</p>
+      <p>Também tenho experiência como voluntário na Paróquia São Judas Tadeu, liderando grupos e me comunicando com o público.</p>
+      <p>Meu objetivo agora é conseguir um estágio ou a primeira oportunidade na área de tecnologia e desenvolvimento web, para aprender e crescer como desenvolvedor.</p>
+    </div>
+  </div>
+</section>
+<!-- ===== 3. FORMAÇÃO E CURSOS (linha do tempo) ===== -->
+<section id="formacao" class="secao" aria-labelledby="t-form">
+  <div class="wrap reveal">
+    <h2 id="t-form">Formação e cursos</h2>
+    <ol class="tl">
+      <li><span class="data">Em andamento</span><h3>Tecnólogo em Análise e Desenvolvimento de Sistemas</h3><p>Graduação com foco em desenvolvimento web.</p></li>
+      <li><span class="data">2026</span><h3>Curso de Git e GitHub</h3><p>Tiago Matos</p></li>
+      <li><span class="data">2026</span><h3>Curso de JavaScript</h3><p>Gustavo Guanabara · Curso em Vídeo</p></li>
+      <li><span class="data">2026</span><h3>Desenvolvimento em JavaScript</h3><p>SENAI</p></li>
+      <li><span class="data">2023</span><h3>Curso de Redes</h3><p>SENAI</p></li>
+      <li><span class="data">Concluído</span><h3>Ensino médio</h3></li>
+    </ol>
+  </div>
+</section>
+<!-- ===== 4. HABILIDADES ===== -->
+<section id="habilidades" class="secao" aria-labelledby="t-hab">
+  <div class="wrap reveal">
+    <h2 id="t-hab">Habilidades</h2>
+    <div class="grade">
+      <div class="grupo"><h3>Desenvolvimento web</h3><ul class="chips"><li class="chip">HTML</li><li class="chip">CSS</li><li class="chip">JavaScript</li></ul></div>
+      <div class="grupo"><h3>Ferramentas</h3><ul class="chips"><li class="chip">Git</li><li class="chip">GitHub</li></ul></div>
+      <div class="grupo"><h3>Conhecimentos</h3><ul class="chips"><li class="chip">Lógica de Programação</li><li class="chip">Inglês Intermediário</li></ul></div>
+    </div>
+  </div>
+</section>
+<!-- ===== 5. PROJETOS ===== -->
+<!-- Para ativar os botões: troque cada href="#" pelo link real do GitHub ou da demonstração -->
+<section id="projetos" class="secao" aria-labelledby="t-proj">
+  <div class="wrap reveal">
+    <h2 id="t-proj">Projetos</h2>
+    <div class="grade">
+      <article class="proj">
+        <div class="thumb" aria-hidden="true">🌊</div>
+        <h3>Simulador de Sensores de Alagamento</h3>
+        <p>Projeto acadêmico que simula sensores de alagamento, com foco na prevenção de enchentes.</p>
+        <ul class="chips"><li class="chip">HTML</li><li class="chip">CSS</li><li class="chip">JavaScript</li></ul>
+        <div class="links"><a href="#" target="_blank" rel="noopener noreferrer">GitHub</a><a href="#" target="_blank" rel="noopener noreferrer">Demo</a></div>
+      </article>
+      <article class="proj">
+        <div class="thumb" aria-hidden="true">💈</div>
+        <h3>Site de Barbearia Moderna</h3>
+        <p>Projeto em grupo no SENAI: página completa de barbearia, com apresentação e serviços.</p>
+        <ul class="chips"><li class="chip">HTML</li><li class="chip">CSS</li><li class="chip">JavaScript</li></ul>
+        <div class="links"><a href="#" target="_blank" rel="noopener noreferrer">GitHub</a><a href="#" target="_blank" rel="noopener noreferrer">Demo</a></div>
+      </article>
+      <article class="proj">
+        <div class="thumb" aria-hidden="true">🎵</div>
+        <h3>Site de Gêneros Musicais</h3>
+        <p>Projeto em grupo feito no ensino fundamental, que conta a história de músicas e gêneros musicais.</p>
+        <ul class="chips"><li class="chip">HTML</li><li class="chip">CSS</li></ul>
+        <div class="links"><a href="#" target="_blank" rel="noopener noreferrer">GitHub</a><a href="#" target="_blank" rel="noopener noreferrer">Demo</a></div>
+      </article>
+    </div>
+  </div>
+</section>
+<!-- ===== 6. EXPERIÊNCIA VOLUNTÁRIA ===== -->
+<section id="voluntariado" class="secao" aria-labelledby="t-vol">
+  <div class="wrap reveal">
+    <h2 id="t-vol">Experiência voluntária</h2>
+    <div class="bloco">
+      <h3>Trabalho voluntário · Paróquia São Judas Tadeu</h3>
+      <p>Liderança de grupos e comunicação com o público.</p>
+      <ul class="chips"><li class="chip">Comunicação</li><li class="chip">Resolução de Problemas</li></ul>
+    </div>
+  </div>
+</section>
+<!-- ===== 7. CONTATO ===== -->
+<section id="contato" class="secao" aria-labelledby="t-cont">
+  <div class="wrap reveal">
+    <h2 id="t-cont">Contato</h2>
+    <p class="lead">Estou em busca de uma oportunidade de estágio em tecnologia e desenvolvimento web. Fale comigo por qualquer um dos canais abaixo.</p>
+    <div class="contatos">
+      <a href="mailto:guilhermedealmeida452@gmail.com"><svg class="ic" aria-hidden="true"><use href="#i-mail"/></svg><span><strong>E-mail</strong><small>guilhermedealmeida452@gmail.com</small></span></a>
+      <a href="https://www.linkedin.com/in/guilherme-de-almeida-cruz-258b4a3b7/" target="_blank" rel="noopener noreferrer"><svg class="ic" aria-hidden="true"><use href="#i-in"/></svg><span><strong>LinkedIn</strong><small>Guilherme de Almeida Cruz</small></span></a>
+      <a href="https://github.com/GuilhermeCruzzz790" target="_blank" rel="noopener noreferrer"><svg class="ic" aria-hidden="true"><use href="#i-gh"/></svg><span><strong>GitHub</strong><small>GuilhermeCruzzz790</small></span></a>
+      <a href="https://www.instagram.com/guilherme_cruzzz_/" target="_blank" rel="noopener noreferrer"><svg class="ic" aria-hidden="true"><use href="#i-ig"/></svg><span><strong>Instagram</strong><small>@guilherme_cruzzz_</small></span></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap"><p>© <span id="ano">2026</span> Guilherme de Almeida Cruz. Todos os direitos reservados.</p></div>
+</footer>
+</body>
+</html>
